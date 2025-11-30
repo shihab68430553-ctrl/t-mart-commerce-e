@@ -17,7 +17,7 @@ return (
         <div className='flex gap-5 mt-7'>
           <MdLocationPin className='text-xl' />
           <p className='font-normal text-sm text-secondary '>
-            194 Main Md T, Allama Iqbal
+            194 Main Md T, Shihab Ahammed
             VIC 3057, USA
           </p>
         </div>
